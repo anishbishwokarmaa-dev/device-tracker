@@ -1,0 +1,64 @@
+{
+  "name": "device-tracker",
+  "version": "1.0.0",
+  "description": "Device Location Tracker Desktop Application",
+  "main": "main.js",
+  "homepage": "./",
+  
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [
+    "device",
+    "tracker",
+    "location"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.devicetracker.app",
+        "win": {
+    "icon": "assets/icon.ico"
+  },
+  "mac": {
+    "icon": "assets/icon.icns"
+  },
+  "linux": {
+    "icon": "assets/icon.png"
+  }},
+    "productName": "Device Location Tracker",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "certificateFile": null,
+      "certificatePassword": null,
+      "signingHashAlgorithms": [
+        "sha256"
+      ],
+      "sign": null
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Device Tracker"
+    }
+  }
+

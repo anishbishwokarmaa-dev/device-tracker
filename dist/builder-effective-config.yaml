@@ -1,0 +1,12 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.devicetracker.app
+win:
+  icon: assets/icon.ico
+mac:
+  icon: assets/icon.icns
+linux:
+  icon: assets/icon.png
+files: []
+electronVersion: 31.7.7
